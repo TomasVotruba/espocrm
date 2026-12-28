@@ -1,8 +1,8 @@
 name: Test Integration on MySQL
 
 on:
-  schedule:
-    - cron:  '0 10 * * *'
+  push:
+    branches: ["**"]
 
 jobs:
   test:
